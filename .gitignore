@@ -1,0 +1,7 @@
+.env
+*.pyc
+__pycache__/
+warnings.json
+violations_log.json
+*.log
+
